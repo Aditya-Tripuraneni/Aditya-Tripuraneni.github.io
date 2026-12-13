@@ -24,17 +24,6 @@ const OpenSourceCard: React.FC<OpenSourceCardProps> = ({ contribution }) => {
       </div>
 
       <p className={styles.summary}>{contribution.summary}</p>
-
-      <ul className={styles.prList}>
-        {contribution.pullRequests.map((pr) => (
-          <li key={pr.number}>
-            <a href={pr.url} target="_blank" rel="noopener noreferrer" className={styles.prLink}>
-              <span className={styles.prNumber}>#{pr.number}</span> {pr.title}
-            </a>
-            <span className={styles.merged}>Merged</span>
-          </li>
-        ))}
-      </ul>
     </div>
   );
 };

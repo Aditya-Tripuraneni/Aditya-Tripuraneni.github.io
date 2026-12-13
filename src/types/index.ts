@@ -31,5 +31,4 @@ export interface OpenSourceContribution {
   repoUrl: string;
   stars: string;
   summary: string;
-  pullRequests: { number: number; title: string; url: string }[];
 }

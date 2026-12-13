@@ -1,5 +1,5 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
-import { buildDiscordPayload, firstIp, isBot, lookupNetwork, parseVisit } from './visit'
+import { buildDiscordPayload, firstIp, isBot, lookupNetwork, parseVisit } from './visit.js'
 
 export interface HandlerDeps {
   fetchFn?: typeof fetch

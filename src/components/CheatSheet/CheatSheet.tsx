@@ -23,7 +23,7 @@ const CheatSheet: React.FC = () => {
     .join('\n\n');
 
   const openSource = openSourceData
-    .map((item) => `• ${item.project} (${item.stars}★): ${item.pullRequests.map((pr) => `#${pr.number}`).join(', ')} merged`)
+    .map((item) => `• ${item.project} (${item.stars}★)`)
     .join('\n');
 
   const cheatSheetText = `Aditya Tripuraneni – Backend & Infrastructure Engineer
